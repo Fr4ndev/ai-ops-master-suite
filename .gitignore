@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+.cursor/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Graphify local outputs (generated per-project)
+graphify-out/
+
+# CodeGraphContext local data
+.codegraphcontext/
+kuzudb/
+
+# Environment
+.env
+.env.local
+
+# Archives
+*.zip
+*.tar.gz

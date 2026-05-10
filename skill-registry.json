@@ -1,0 +1,198 @@
+{
+  "last_updated": "2026-05-10",
+  "total_skills": 26,
+  "categories": {
+    "fundamentals": [
+      "01-git-ops",
+      "02-terminal-mastery",
+      "03-code-quality",
+      "04-deployment",
+      "05-agentic-setup",
+      "06-debugger",
+      "07-web-search"
+    ],
+    "meta": [
+      "skill-creator-pro",
+      "autonomous-pr-agent",
+      "repo-health-auditor",
+      "project-brain",
+      "skill-discovery",
+      "graphify",
+      "sema4ai-action-server",
+      "code-graph-pipeline"
+    ],
+    "devops": [
+      "terraform-master",
+      "self-healing-agent",
+      "cloud-cost-optimizer",
+      "security-scanner",
+      "gh-actions-orchestrator",
+      "docling"
+    ],
+    "code-intelligence": [
+      "codegraphcontext",
+      "code-graph-rag-mcp",
+      "raged",
+      "graph-rag-indexer"
+    ],
+    "github-master": ["github-master"]
+  },
+  "registry": [
+    {
+      "name": "01-git-ops",
+      "path": "fundamentals/01-git-ops.md",
+      "description": "Universal git operations: stage, commit, push, branch management. Safe workflow with semantic commit messages.",
+      "status": "ready"
+    },
+    {
+      "name": "02-terminal-mastery",
+      "path": "fundamentals/02-terminal-mastery.md",
+      "description": "Linux/bash mastery: file operations, process management, networking, system monitoring.",
+      "status": "ready"
+    },
+    {
+      "name": "03-code-quality",
+      "path": "fundamentals/03-code-quality.md",
+      "description": "Code review checklist, Python-specific checks, security scans, refactoring suggestions template.",
+      "status": "ready"
+    },
+    {
+      "name": "04-deployment",
+      "path": "fundamentals/04-deployment.md",
+      "description": "Deploy and configure services, Docker containers, systemd, environment variables, production readiness.",
+      "status": "ready"
+    },
+    {
+      "name": "05-agentic-setup",
+      "path": "fundamentals/05-agentic-setup.md",
+      "description": "Standardize agent-ready project scaffolding, AGENTS.md templates, context refresh scripts.",
+      "status": "ready"
+    },
+    {
+      "name": "06-debugger",
+      "path": "fundamentals/06-debugger.md",
+      "description": "Systematic 6-step debugging protocol: reproduce, gather context, check logs, isolate, hypothesize, fix. Enhanced version at enhanced/06-debugger-enhanced.md.",
+      "status": "ready"
+    },
+    {
+      "name": "07-web-search",
+      "path": "fundamentals/07-web-search.md",
+      "description": "Systematic web research: effective queries, URL fetching, knowledge validation, source citation.",
+      "status": "ready"
+    },
+    {
+      "name": "skill-creator-pro",
+      "path": "master-skills/meta/skill-creator-pro",
+      "description": "Advanced protocol for creating robust, modular, and self-validating Agent Skills.",
+      "status": "ready"
+    },
+    {
+      "name": "autonomous-pr-agent",
+      "path": "master-skills/meta/autonomous-pr-agent",
+      "description": "End-to-end automation of the Pull Request lifecycle: review, labeling, description generation.",
+      "status": "ready"
+    },
+    {
+      "name": "repo-health-auditor",
+      "path": "master-skills/meta/repo-health-auditor",
+      "description": "Continuous repository scanning for best practices, security, and code quality.",
+      "status": "ready"
+    },
+    {
+      "name": "project-brain",
+      "path": "master-skills/meta/project-brain",
+      "description": "Centralized context management and strategic decision-making for multi-agent teams.",
+      "status": "ready"
+    },
+    {
+      "name": "skill-discovery",
+      "path": "master-skills/meta/skill-discovery",
+      "description": "Dynamic identification and cataloging of available agent skills.",
+      "status": "ready"
+    },
+    {
+      "name": "graphify",
+      "path": "master-skills/meta/graphify",
+      "description": "Turn any input (code, docs, papers, images) into a knowledge graph with clustered communities, HTML + JSON + audit report.",
+      "status": "ready"
+    },
+    {
+      "name": "sema4ai-action-server",
+      "path": "master-skills/meta/sema4ai-action-server",
+      "description": "Complete reference for Sema4.ai Action Server: expose any Python function as MCP tool. @action patterns, conda environments, --expose tunnels, LangChain integration.",
+      "status": "ready"
+    },
+    {
+      "name": "code-graph-pipeline",
+      "path": "master-skills/meta/code-graph-pipeline",
+      "description": "Meta-skill: combined pipeline graphify + CodeGraphContext + Ollama + Qdrant. Attack any codebase with full code intelligence in minutes.",
+      "status": "ready"
+    },
+    {
+      "name": "terraform-master",
+      "path": "master-skills/devops/terraform-master",
+      "description": "Professional infrastructure-as-code orchestration: cloud resources, state management, HCL validation.",
+      "status": "ready"
+    },
+    {
+      "name": "self-healing-agent",
+      "path": "master-skills/devops/self-healing-agent",
+      "description": "Autonomous infrastructure remediation: incident response, service recovery, automated rollbacks.",
+      "status": "ready"
+    },
+    {
+      "name": "cloud-cost-optimizer",
+      "path": "master-skills/devops/cloud-cost-optimizer",
+      "description": "Analysis and automated reduction of cloud infrastructure spending.",
+      "status": "ready"
+    },
+    {
+      "name": "security-scanner",
+      "path": "master-skills/devops/security-scanner",
+      "description": "Proactive vulnerability detection and automated patching for infrastructure hardening.",
+      "status": "ready"
+    },
+    {
+      "name": "gh-actions-orchestrator",
+      "path": "master-skills/devops/gh-actions-orchestrator",
+      "description": "Management and validation of complex CI/CD workflows and GitHub Actions pipelines.",
+      "status": "ready"
+    },
+    {
+      "name": "docling",
+      "path": "master-skills/devops/docling",
+      "description": "Document processing stack: PDF/DOC → Markdown via OCR (Docling + EasyOCR). Exposed as MCP tools via Sema4.ai Action Server.",
+      "status": "ready"
+    },
+    {
+      "name": "codegraphcontext",
+      "path": "master-skills/code-intelligence/codegraphcontext",
+      "description": "Convert code repos into queryable graph databases for AI agents via MCP server + CLI. 15 languages, Tree-sitter, call chains, dead code detection.",
+      "status": "ready"
+    },
+    {
+      "name": "code-graph-rag-mcp",
+      "path": "master-skills/code-intelligence/code-graph-rag-mcp",
+      "description": "High-performance multi-language code analysis MCP server: 26 methods, semantic search, clone detection, impact analysis. 5.5x faster than native tools.",
+      "status": "ready"
+    },
+    {
+      "name": "raged",
+      "path": "master-skills/code-intelligence/raged",
+      "description": "AST-RAG: Hybrid code intelligence with Tree-sitter + Neo4j graph + Qdrant embeddings. Python-native with MCP server.",
+      "status": "ready"
+    },
+    {
+      "name": "graph-rag-indexer",
+      "path": "master-skills/code-intelligence/graph-rag-indexer",
+      "description": "Comparative framework: Vector-only RAG vs GraphRAG for code retrieval. Educational benchmark for structural vs semantic search.",
+      "status": "ready"
+    },
+    {
+      "name": "github-master",
+      "path": "master-skills/github-master",
+      "description": "Advanced GitHub automation and repository management: issue/PR automation, repository health audits, CI/CD workflow management.",
+      "status": "ready"
+    }
+  ]
+}
